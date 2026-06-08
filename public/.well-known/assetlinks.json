@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wellnessz.nips",
+      "sha256_cert_fingerprints": [
+        "00:ED:60:9B:90:88:A4:28:E5:EF:23:12:FD:27:32:27:03:45:15:D1:FC:53:CC:9F:25:61:D0:CD:B8:0B:0D:C1"
+      ]
+    }
+  }
+]
